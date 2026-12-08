@@ -1,0 +1,1 @@
+function curclock():double; external;
